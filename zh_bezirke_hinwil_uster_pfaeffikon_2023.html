@@ -1,0 +1,1022 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    
+        <script>
+            L_NO_TOUCH = false;
+            L_DISABLE_3D = false;
+        </script>
+    
+    <style>html, body {width: 100%;height: 100%;margin: 0;padding: 0;}</style>
+    <style>#map {position:absolute;top:0;bottom:0;right:0;left:0;}</style>
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.6.0/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-1.12.4.min.js"></script>
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.2.0/js/bootstrap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.6.0/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.2.0/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.2.0/css/bootstrap-theme.min.css"/>
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.6.3/css/font-awesome.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_452fa75f470ee54c5add29e25fa334fb {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+            </style>
+        
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_452fa75f470ee54c5add29e25fa334fb" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_452fa75f470ee54c5add29e25fa334fb = L.map(
+                "map_452fa75f470ee54c5add29e25fa334fb",
+                {
+                    center: [47.31, 8.83],
+                    crs: L.CRS.EPSG3857,
+                    zoom: 11,
+                    zoomControl: true,
+                    preferCanvas: false,
+                }
+            );
+            L.control.scale().addTo(map_452fa75f470ee54c5add29e25fa334fb);
+
+            
+
+        
+    
+            var tile_layer_9923180f59f31d53323fdb7386918b0d = L.tileLayer(
+                "https://cartodb-basemaps-{s}.global.ssl.fastly.net/light_all/{z}/{x}/{y}.png",
+                {"attribution": "\u0026copy; \u003ca href=\"http://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors \u0026copy; \u003ca href=\"http://cartodb.com/attributions\"\u003eCartoDB\u003c/a\u003e, CartoDB \u003ca href =\"http://cartodb.com/attributions\"\u003eattributions\u003c/a\u003e", "detectRetina": false, "maxNativeZoom": 18, "maxZoom": 18, "minZoom": 0, "noWrap": false, "opacity": 1, "subdomains": "abc", "tms": false}
+            ).addTo(map_452fa75f470ee54c5add29e25fa334fb);
+        
+    
+            var feature_group_ca6883c34ca216b3f3ec86eae0374127 = L.featureGroup(
+                {}
+            ).addTo(map_452fa75f470ee54c5add29e25fa334fb);
+        
+    
+        function geo_json_87b661cfbd45c332e6e54b12a8649cf1_styler(feature) {
+            switch(feature.id) {
+                default:
+                    return {"color": "#000000", "fillColor": "#000000", "fillOpacity": 0.04, "opacity": 0.6, "weight": 2};
+            }
+        }
+
+        function geo_json_87b661cfbd45c332e6e54b12a8649cf1_onEachFeature(feature, layer) {
+            layer.on({
+            });
+        };
+        var geo_json_87b661cfbd45c332e6e54b12a8649cf1 = L.geoJson(null, {
+                onEachFeature: geo_json_87b661cfbd45c332e6e54b12a8649cf1_onEachFeature,
+            
+                style: geo_json_87b661cfbd45c332e6e54b12a8649cf1_styler,
+        });
+
+        function geo_json_87b661cfbd45c332e6e54b12a8649cf1_add (data) {
+            geo_json_87b661cfbd45c332e6e54b12a8649cf1
+                .addData(data)
+                .addTo(feature_group_ca6883c34ca216b3f3ec86eae0374127);
+        }
+            geo_json_87b661cfbd45c332e6e54b12a8649cf1_add({"features": [{"geometry": {"coordinates": [[[8.860706040002698, 47.258050909416625], [8.79803138043281, 47.258435006302285], [8.737011617262032, 47.28855162824348], [8.735574922491374, 47.3095955452542], [8.767359557125495, 47.34309566628031], [8.921140614441914, 47.35968875180053], [8.94624142771028, 47.34409483721621], [8.929785024388993, 47.266844151618756], [8.860706040002698, 47.258050909416625]]], "type": "Polygon"}, "id": "0", "type": "Feature"}], "type": "FeatureCollection"});
+
+        
+    
+            var circle_marker_45303a16d389ea73312ffe5f9efeb7a6 = L.circleMarker(
+                [47.32965003301373, 8.86272165677691],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3388ff", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 0.9, "radius": 14.065359055225994, "stroke": true, "weight": 3}
+            ).addTo(feature_group_ca6883c34ca216b3f3ec86eae0374127);
+        
+    
+        var popup_6b5e302eaf504a5855fb5292ffc8e4ec = L.popup({"maxWidth": 260});
+
+        
+            var html_328f030fb3c2cbc9c706cc5e04278c14 = $(`<div id="html_328f030fb3c2cbc9c706cc5e04278c14" style="width: 100.0%; height: 100.0%;"><b>Bäretswil</b><br/>BFS: 0111<br/>15+ Einwohner:innen: 4'317</div>`)[0];
+            popup_6b5e302eaf504a5855fb5292ffc8e4ec.setContent(html_328f030fb3c2cbc9c706cc5e04278c14);
+        
+
+        circle_marker_45303a16d389ea73312ffe5f9efeb7a6.bindPopup(popup_6b5e302eaf504a5855fb5292ffc8e4ec)
+        ;
+
+        
+    
+    
+            circle_marker_45303a16d389ea73312ffe5f9efeb7a6.bindTooltip(
+                `<div>
+                     Bäretswil — 15+: 4'317
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var circle_marker_64bf393e72eb0c9a76bdda7712061b4e = L.circleMarker(
+                [47.26654967809691, 8.804421292980722],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3388ff", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 0.9, "radius": 17.180525695998668, "stroke": true, "weight": 3}
+            ).addTo(feature_group_ca6883c34ca216b3f3ec86eae0374127);
+        
+    
+        var popup_ba85f92d593be6e34d83b8a81916afd1 = L.popup({"maxWidth": 260});
+
+        
+            var html_ce4cdf662bff338430090e5d53b54143 = $(`<div id="html_ce4cdf662bff338430090e5d53b54143" style="width: 100.0%; height: 100.0%;"><b>Bubikon</b><br/>BFS: 0112<br/>15+ Einwohner:innen: 6'441</div>`)[0];
+            popup_ba85f92d593be6e34d83b8a81916afd1.setContent(html_ce4cdf662bff338430090e5d53b54143);
+        
+
+        circle_marker_64bf393e72eb0c9a76bdda7712061b4e.bindPopup(popup_ba85f92d593be6e34d83b8a81916afd1)
+        ;
+
+        
+    
+    
+            circle_marker_64bf393e72eb0c9a76bdda7712061b4e.bindTooltip(
+                `<div>
+                     Bubikon — 15+: 6'441
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var circle_marker_f13ac165535e23c70bd8f530595d16b5 = L.circleMarker(
+                [47.26991979178741, 8.852539463903543],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3388ff", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 0.9, "radius": 17.47802891465605, "stroke": true, "weight": 3}
+            ).addTo(feature_group_ca6883c34ca216b3f3ec86eae0374127);
+        
+    
+        var popup_418c316414706b0d417fe63df3a360b8 = L.popup({"maxWidth": 260});
+
+        
+            var html_0550346860f045d2b48edee35aa1fdd5 = $(`<div id="html_0550346860f045d2b48edee35aa1fdd5" style="width: 100.0%; height: 100.0%;"><b>Dürnten</b><br/>BFS: 0113<br/>15+ Einwohner:innen: 6'666</div>`)[0];
+            popup_418c316414706b0d417fe63df3a360b8.setContent(html_0550346860f045d2b48edee35aa1fdd5);
+        
+
+        circle_marker_f13ac165535e23c70bd8f530595d16b5.bindPopup(popup_418c316414706b0d417fe63df3a360b8)
+        ;
+
+        
+    
+    
+            circle_marker_f13ac165535e23c70bd8f530595d16b5.bindTooltip(
+                `<div>
+                     Dürnten — 15+: 6'666
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var circle_marker_328382f9244e160b28a766efdb96966c = L.circleMarker(
+                [47.332927182311565, 8.920396681508628],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3388ff", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 0.9, "radius": 10.05226885815776, "stroke": true, "weight": 3}
+            ).addTo(feature_group_ca6883c34ca216b3f3ec86eae0374127);
+        
+    
+        var popup_60bca746dab25a5b403bd813d79e5280 = L.popup({"maxWidth": 260});
+
+        
+            var html_c7b79b91c79397262c48be67b1f8aa55 = $(`<div id="html_c7b79b91c79397262c48be67b1f8aa55" style="width: 100.0%; height: 100.0%;"><b>Fischenthal</b><br/>BFS: 0114<br/>15+ Einwohner:innen: 2'205</div>`)[0];
+            popup_60bca746dab25a5b403bd813d79e5280.setContent(html_c7b79b91c79397262c48be67b1f8aa55);
+        
+
+        circle_marker_328382f9244e160b28a766efdb96966c.bindPopup(popup_60bca746dab25a5b403bd813d79e5280)
+        ;
+
+        
+    
+    
+            circle_marker_328382f9244e160b28a766efdb96966c.bindTooltip(
+                `<div>
+                     Fischenthal — 15+: 2'205
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var circle_marker_792953b474ae75bfc9f615c1114d90ac = L.circleMarker(
+                [47.30647084194917, 8.757206157978795],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3388ff", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 0.9, "radius": 20.252158445032546, "stroke": true, "weight": 3}
+            ).addTo(feature_group_ca6883c34ca216b3f3ec86eae0374127);
+        
+    
+        var popup_7a3e014f7e35804bfe691e4a938b13ad = L.popup({"maxWidth": 260});
+
+        
+            var html_74f24d7fd6a10fab88604298dfaf5a64 = $(`<div id="html_74f24d7fd6a10fab88604298dfaf5a64" style="width: 100.0%; height: 100.0%;"><b>Gossau (ZH)</b><br/>BFS: 0115<br/>15+ Einwohner:innen: 8'950</div>`)[0];
+            popup_7a3e014f7e35804bfe691e4a938b13ad.setContent(html_74f24d7fd6a10fab88604298dfaf5a64);
+        
+
+        circle_marker_792953b474ae75bfc9f615c1114d90ac.bindPopup(popup_7a3e014f7e35804bfe691e4a938b13ad)
+        ;
+
+        
+    
+    
+            circle_marker_792953b474ae75bfc9f615c1114d90ac.bindTooltip(
+                `<div>
+                     Gossau (ZH) — 15+: 8'950
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var circle_marker_6927d0a6633b9c710d9955258ee0f9cf = L.circleMarker(
+                [47.2787651543111, 8.762113623335752],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3388ff", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 0.9, "radius": 12.156950778318093, "stroke": true, "weight": 3}
+            ).addTo(feature_group_ca6883c34ca216b3f3ec86eae0374127);
+        
+    
+        var popup_a8df70d284cd64729e7cad9bde33f7a2 = L.popup({"maxWidth": 260});
+
+        
+            var html_2428283eadec88a21dccd38c371f7200 = $(`<div id="html_2428283eadec88a21dccd38c371f7200" style="width: 100.0%; height: 100.0%;"><b>Grüningen</b><br/>BFS: 0116<br/>15+ Einwohner:innen: 3'225</div>`)[0];
+            popup_a8df70d284cd64729e7cad9bde33f7a2.setContent(html_2428283eadec88a21dccd38c371f7200);
+        
+
+        circle_marker_6927d0a6633b9c710d9955258ee0f9cf.bindPopup(popup_a8df70d284cd64729e7cad9bde33f7a2)
+        ;
+
+        
+    
+    
+            circle_marker_6927d0a6633b9c710d9955258ee0f9cf.bindTooltip(
+                `<div>
+                     Grüningen — 15+: 3'225
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var circle_marker_fab7df509b18c18629b9d4dbb17eb1d3 = L.circleMarker(
+                [47.30257277748715, 8.878031935341236],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3388ff", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 0.9, "radius": 21.46918777501731, "stroke": true, "weight": 3}
+            ).addTo(feature_group_ca6883c34ca216b3f3ec86eae0374127);
+        
+    
+        var popup_1692215411957ff45d8b8acdd42c12a8 = L.popup({"maxWidth": 260});
+
+        
+            var html_bfac239315d981519beb9984d964ff61 = $(`<div id="html_bfac239315d981519beb9984d964ff61" style="width: 100.0%; height: 100.0%;"><b>Hinwil</b><br/>BFS: 0117<br/>15+ Einwohner:innen: 10'058</div>`)[0];
+            popup_1692215411957ff45d8b8acdd42c12a8.setContent(html_bfac239315d981519beb9984d964ff61);
+        
+
+        circle_marker_fab7df509b18c18629b9d4dbb17eb1d3.bindPopup(popup_1692215411957ff45d8b8acdd42c12a8)
+        ;
+
+        
+    
+    
+            circle_marker_fab7df509b18c18629b9d4dbb17eb1d3.bindTooltip(
+                `<div>
+                     Hinwil — 15+: 10'058
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var circle_marker_906527a5c02e6a298b4366ddd426ec88 = L.circleMarker(
+                [47.262879930939235, 8.882220135464975],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3388ff", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 0.9, "radius": 22.40710816477438, "stroke": true, "weight": 3}
+            ).addTo(feature_group_ca6883c34ca216b3f3ec86eae0374127);
+        
+    
+        var popup_78e3f9474fd98eac4e83b86ce40d4e32 = L.popup({"maxWidth": 260});
+
+        
+            var html_9a39e509391f6da85fdbafedf367a6b3 = $(`<div id="html_9a39e509391f6da85fdbafedf367a6b3" style="width: 100.0%; height: 100.0%;"><b>Rüti (ZH)</b><br/>BFS: 0118<br/>15+ Einwohner:innen: 10'956</div>`)[0];
+            popup_78e3f9474fd98eac4e83b86ce40d4e32.setContent(html_9a39e509391f6da85fdbafedf367a6b3);
+        
+
+        circle_marker_906527a5c02e6a298b4366ddd426ec88.bindPopup(popup_78e3f9474fd98eac4e83b86ce40d4e32)
+        ;
+
+        
+    
+    
+            circle_marker_906527a5c02e6a298b4366ddd426ec88.bindTooltip(
+                `<div>
+                     Rüti (ZH) — 15+: 10'956
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var circle_marker_56e6ba4a3f40ff46a2190b03bf40a927 = L.circleMarker(
+                [47.34309566628031, 8.767359557125495],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3388ff", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 0.9, "radius": 7.535211592191126, "stroke": true, "weight": 3}
+            ).addTo(feature_group_ca6883c34ca216b3f3ec86eae0374127);
+        
+    
+        var popup_2a4224b8e3e5159b0e3697a3a6d59e39 = L.popup({"maxWidth": 260});
+
+        
+            var html_e8daca1d85f2fc61d27b136075099dd4 = $(`<div id="html_e8daca1d85f2fc61d27b136075099dd4" style="width: 100.0%; height: 100.0%;"><b>Seegräben</b><br/>BFS: 0119<br/>15+ Einwohner:innen: 1'239</div>`)[0];
+            popup_2a4224b8e3e5159b0e3697a3a6d59e39.setContent(html_e8daca1d85f2fc61d27b136075099dd4);
+        
+
+        circle_marker_56e6ba4a3f40ff46a2190b03bf40a927.bindPopup(popup_2a4224b8e3e5159b0e3697a3a6d59e39)
+        ;
+
+        
+    
+    
+            circle_marker_56e6ba4a3f40ff46a2190b03bf40a927.bindTooltip(
+                `<div>
+                     Seegräben — 15+: 1'239
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var circle_marker_8b314c813a293ec07537795a68e0dc93 = L.circleMarker(
+                [47.283374524652686, 8.930246784512361],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3388ff", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 0.9, "radius": 20.26120766730943, "stroke": true, "weight": 3}
+            ).addTo(feature_group_ca6883c34ca216b3f3ec86eae0374127);
+        
+    
+        var popup_b706be40b4715ef9c21461cdc5d186a1 = L.popup({"maxWidth": 260});
+
+        
+            var html_7cafb779226295b1971d9a3e4d0cdb87 = $(`<div id="html_7cafb779226295b1971d9a3e4d0cdb87" style="width: 100.0%; height: 100.0%;"><b>Wald (ZH)</b><br/>BFS: 0120<br/>15+ Einwohner:innen: 8'958</div>`)[0];
+            popup_b706be40b4715ef9c21461cdc5d186a1.setContent(html_7cafb779226295b1971d9a3e4d0cdb87);
+        
+
+        circle_marker_8b314c813a293ec07537795a68e0dc93.bindPopup(popup_b706be40b4715ef9c21461cdc5d186a1)
+        ;
+
+        
+    
+    
+            circle_marker_8b314c813a293ec07537795a68e0dc93.bindTooltip(
+                `<div>
+                     Wald (ZH) — 15+: 8'958
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var circle_marker_dff7903dce541896eb528d0e91f9a111 = L.circleMarker(
+                [47.3321700947676, 8.821414806157042],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3388ff", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 0.9, "radius": 32.0, "stroke": true, "weight": 3}
+            ).addTo(feature_group_ca6883c34ca216b3f3ec86eae0374127);
+        
+    
+        var popup_788b65a8a72fda21c040d298f2bb5fdd = L.popup({"maxWidth": 260});
+
+        
+            var html_2fff78a3320df63b12ddfe49b856e4b3 = $(`<div id="html_2fff78a3320df63b12ddfe49b856e4b3" style="width: 100.0%; height: 100.0%;"><b>Wetzikon (ZH)</b><br/>BFS: 0121<br/>15+ Einwohner:innen: 22'345</div>`)[0];
+            popup_788b65a8a72fda21c040d298f2bb5fdd.setContent(html_2fff78a3320df63b12ddfe49b856e4b3);
+        
+
+        circle_marker_dff7903dce541896eb528d0e91f9a111.bindPopup(popup_788b65a8a72fda21c040d298f2bb5fdd)
+        ;
+
+        
+    
+    
+            circle_marker_dff7903dce541896eb528d0e91f9a111.bindTooltip(
+                `<div>
+                     Wetzikon (ZH) — 15+: 22'345
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var feature_group_481c8cda332d2b0ecc44e872818a552a = L.featureGroup(
+                {}
+            ).addTo(map_452fa75f470ee54c5add29e25fa334fb);
+        
+    
+        function geo_json_0e723441673811c9dcf0acb7df087d8b_styler(feature) {
+            switch(feature.id) {
+                default:
+                    return {"color": "#0050b5", "fillColor": "#0050b5", "fillOpacity": 0.04, "opacity": 0.6, "weight": 2};
+            }
+        }
+
+        function geo_json_0e723441673811c9dcf0acb7df087d8b_onEachFeature(feature, layer) {
+            layer.on({
+            });
+        };
+        var geo_json_0e723441673811c9dcf0acb7df087d8b = L.geoJson(null, {
+                onEachFeature: geo_json_0e723441673811c9dcf0acb7df087d8b_onEachFeature,
+            
+                style: geo_json_0e723441673811c9dcf0acb7df087d8b_styler,
+        });
+
+        function geo_json_0e723441673811c9dcf0acb7df087d8b_add (data) {
+            geo_json_0e723441673811c9dcf0acb7df087d8b
+                .addData(data)
+                .addTo(feature_group_481c8cda332d2b0ecc44e872818a552a);
+        }
+            geo_json_0e723441673811c9dcf0acb7df087d8b_add({"features": [{"geometry": {"coordinates": [[[8.716085001433736, 47.289232470022604], [8.687626137753224, 47.29273027562136], [8.662024470951883, 47.30566472504808], [8.58902222872111, 47.39350648783657], [8.637020462745813, 47.4221861682244], [8.682460577448483, 47.41183044140721], [8.732563654225078, 47.37668819359288], [8.740617893096275, 47.36590914606012], [8.758535532217547, 47.32856278201798], [8.716085001433736, 47.289232470022604]]], "type": "Polygon"}, "id": "0", "type": "Feature"}], "type": "FeatureCollection"});
+
+        
+    
+            var circle_marker_bf44875187695a677d4ea6073aa221aa = L.circleMarker(
+                [47.38983100185057, 8.61278175277627],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3388ff", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 0.9, "radius": 30.00489898189376, "stroke": true, "weight": 3}
+            ).addTo(feature_group_481c8cda332d2b0ecc44e872818a552a);
+        
+    
+        var popup_7542cb2fc90fb337b4a5a5cf616e7bec = L.popup({"maxWidth": 260});
+
+        
+            var html_13bd2fe7b04b573e3fa0173582175154 = $(`<div id="html_13bd2fe7b04b573e3fa0173582175154" style="width: 100.0%; height: 100.0%;"><b>Dübendorf</b><br/>BFS: 0191<br/>15+ Einwohner:innen: 27'073</div>`)[0];
+            popup_7542cb2fc90fb337b4a5a5cf616e7bec.setContent(html_13bd2fe7b04b573e3fa0173582175154);
+        
+
+        circle_marker_bf44875187695a677d4ea6073aa221aa.bindPopup(popup_7542cb2fc90fb337b4a5a5cf616e7bec)
+        ;
+
+        
+    
+    
+            circle_marker_bf44875187695a677d4ea6073aa221aa.bindTooltip(
+                `<div>
+                     Dübendorf — 15+: 27'073
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var circle_marker_fb3184db5d30ab7475890be39208cd07 = L.circleMarker(
+                [47.29907769048968, 8.686020949609091],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3388ff", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 0.9, "radius": 15.756798096690337, "stroke": true, "weight": 3}
+            ).addTo(feature_group_481c8cda332d2b0ecc44e872818a552a);
+        
+    
+        var popup_925f4208a14e301886d6291d04ac883f = L.popup({"maxWidth": 260});
+
+        
+            var html_1671f680ab2956229a3fc03ab918b63e = $(`<div id="html_1671f680ab2956229a3fc03ab918b63e" style="width: 100.0%; height: 100.0%;"><b>Egg</b><br/>BFS: 0192<br/>15+ Einwohner:innen: 7'466</div>`)[0];
+            popup_925f4208a14e301886d6291d04ac883f.setContent(html_1671f680ab2956229a3fc03ab918b63e);
+        
+
+        circle_marker_fb3184db5d30ab7475890be39208cd07.bindPopup(popup_925f4208a14e301886d6291d04ac883f)
+        ;
+
+        
+    
+    
+            circle_marker_fb3184db5d30ab7475890be39208cd07.bindTooltip(
+                `<div>
+                     Egg — 15+: 7'466
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var circle_marker_f1eeb83efadcdb2a72d203d55ac136ae = L.circleMarker(
+                [47.365962834249075, 8.636852777761204],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3388ff", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 0.9, "radius": 16.229830491573562, "stroke": true, "weight": 3}
+            ).addTo(feature_group_481c8cda332d2b0ecc44e872818a552a);
+        
+    
+        var popup_30152bb0eaaf81fbceeffac9543b437c = L.popup({"maxWidth": 260});
+
+        
+            var html_99ca001ff5e9e7ebb03ac1b71c22a297 = $(`<div id="html_99ca001ff5e9e7ebb03ac1b71c22a297" style="width: 100.0%; height: 100.0%;"><b>Fällanden</b><br/>BFS: 0193<br/>15+ Einwohner:innen: 7'921</div>`)[0];
+            popup_30152bb0eaaf81fbceeffac9543b437c.setContent(html_99ca001ff5e9e7ebb03ac1b71c22a297);
+        
+
+        circle_marker_f1eeb83efadcdb2a72d203d55ac136ae.bindPopup(popup_30152bb0eaaf81fbceeffac9543b437c)
+        ;
+
+        
+    
+    
+            circle_marker_f1eeb83efadcdb2a72d203d55ac136ae.bindTooltip(
+                `<div>
+                     Fällanden — 15+: 7'921
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var circle_marker_5b77b35905050f5035621bddb549bee9 = L.circleMarker(
+                [47.366179574488534, 8.679781039801599],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3388ff", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 0.9, "radius": 12.268211433961898, "stroke": true, "weight": 3}
+            ).addTo(feature_group_481c8cda332d2b0ecc44e872818a552a);
+        
+    
+        var popup_21fc37de47d6c4cec4f7666a71e365c8 = L.popup({"maxWidth": 260});
+
+        
+            var html_c01dd09af7c64282e2c16b82c98c727b = $(`<div id="html_c01dd09af7c64282e2c16b82c98c727b" style="width: 100.0%; height: 100.0%;"><b>Greifensee</b><br/>BFS: 0194<br/>15+ Einwohner:innen: 4'526</div>`)[0];
+            popup_21fc37de47d6c4cec4f7666a71e365c8.setContent(html_c01dd09af7c64282e2c16b82c98c727b);
+        
+
+        circle_marker_5b77b35905050f5035621bddb549bee9.bindPopup(popup_21fc37de47d6c4cec4f7666a71e365c8)
+        ;
+
+        
+    
+    
+            circle_marker_5b77b35905050f5035621bddb549bee9.bindTooltip(
+                `<div>
+                     Greifensee — 15+: 4'526
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var circle_marker_46be256df5dfcf5b78ac1621ed40fb9e = L.circleMarker(
+                [47.33460745869677, 8.654119910060784],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3388ff", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 0.9, "radius": 17.51677847121475, "stroke": true, "weight": 3}
+            ).addTo(feature_group_481c8cda332d2b0ecc44e872818a552a);
+        
+    
+        var popup_86298ec02d749c73c2878a04709e8611 = L.popup({"maxWidth": 260});
+
+        
+            var html_50ff1dd816660bc7d829fa9501c1b63b = $(`<div id="html_50ff1dd816660bc7d829fa9501c1b63b" style="width: 100.0%; height: 100.0%;"><b>Maur</b><br/>BFS: 0195<br/>15+ Einwohner:innen: 9'227</div>`)[0];
+            popup_86298ec02d749c73c2878a04709e8611.setContent(html_50ff1dd816660bc7d829fa9501c1b63b);
+        
+
+        circle_marker_46be256df5dfcf5b78ac1621ed40fb9e.bindPopup(popup_86298ec02d749c73c2878a04709e8611)
+        ;
+
+        
+    
+    
+            circle_marker_46be256df5dfcf5b78ac1621ed40fb9e.bindTooltip(
+                `<div>
+                     Maur — 15+: 9'227
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var circle_marker_39e1dfcd5ab2842f4da4847b9af75aec = L.circleMarker(
+                [47.32043634841329, 8.739001178774085],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3388ff", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 0.9, "radius": 10.840698097079969, "stroke": true, "weight": 3}
+            ).addTo(feature_group_481c8cda332d2b0ecc44e872818a552a);
+        
+    
+        var popup_9ea0f7266eaf1bfd8169c6392a2e7ad0 = L.popup({"maxWidth": 260});
+
+        
+            var html_ab1fe857537cc5051bf847d1e4521e66 = $(`<div id="html_ab1fe857537cc5051bf847d1e4521e66" style="width: 100.0%; height: 100.0%;"><b>Mönchaltorf</b><br/>BFS: 0196<br/>15+ Einwohner:innen: 3'534</div>`)[0];
+            popup_9ea0f7266eaf1bfd8169c6392a2e7ad0.setContent(html_ab1fe857537cc5051bf847d1e4521e66);
+        
+
+        circle_marker_39e1dfcd5ab2842f4da4847b9af75aec.bindPopup(popup_9ea0f7266eaf1bfd8169c6392a2e7ad0)
+        ;
+
+        
+    
+    
+            circle_marker_39e1dfcd5ab2842f4da4847b9af75aec.bindTooltip(
+                `<div>
+                     Mönchaltorf — 15+: 3'534
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var circle_marker_2df22f2bd464c98f11f74a4ed9a6ce44 = L.circleMarker(
+                [47.38666525819766, 8.65322326375311],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3388ff", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 0.9, "radius": 12.046651543028426, "stroke": true, "weight": 3}
+            ).addTo(feature_group_481c8cda332d2b0ecc44e872818a552a);
+        
+    
+        var popup_40d56885ecab57a728b22c94ebc009db = L.popup({"maxWidth": 260});
+
+        
+            var html_ece790275901f07502789a7c6088c8d9 = $(`<div id="html_ece790275901f07502789a7c6088c8d9" style="width: 100.0%; height: 100.0%;"><b>Schwerzenbach</b><br/>BFS: 0197<br/>15+ Einwohner:innen: 4'364</div>`)[0];
+            popup_40d56885ecab57a728b22c94ebc009db.setContent(html_ece790275901f07502789a7c6088c8d9);
+        
+
+        circle_marker_2df22f2bd464c98f11f74a4ed9a6ce44.bindPopup(popup_40d56885ecab57a728b22c94ebc009db)
+        ;
+
+        
+    
+    
+            circle_marker_2df22f2bd464c98f11f74a4ed9a6ce44.bindTooltip(
+                `<div>
+                     Schwerzenbach — 15+: 4'364
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var circle_marker_ca31b4670f7b267ebb13a7c2fbc2d13a = L.circleMarker(
+                [47.35937651267328, 8.727510081061583],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3388ff", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 0.9, "radius": 32.0, "stroke": true, "weight": 3}
+            ).addTo(feature_group_481c8cda332d2b0ecc44e872818a552a);
+        
+    
+        var popup_0533fddda797b31e2a9e9d17913f318c = L.popup({"maxWidth": 260});
+
+        
+            var html_73b63e48dd4f26afbfb62c73a934cf4b = $(`<div id="html_73b63e48dd4f26afbfb62c73a934cf4b" style="width: 100.0%; height: 100.0%;"><b>Uster</b><br/>BFS: 0198<br/>15+ Einwohner:innen: 30'793</div>`)[0];
+            popup_0533fddda797b31e2a9e9d17913f318c.setContent(html_73b63e48dd4f26afbfb62c73a934cf4b);
+        
+
+        circle_marker_ca31b4670f7b267ebb13a7c2fbc2d13a.bindPopup(popup_0533fddda797b31e2a9e9d17913f318c)
+        ;
+
+        
+    
+    
+            circle_marker_ca31b4670f7b267ebb13a7c2fbc2d13a.bindTooltip(
+                `<div>
+                     Uster — 15+: 30'793
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var circle_marker_a5544713b6a7f19c84c9c87055a4c5f0 = L.circleMarker(
+                [47.39486320241611, 8.682064436776033],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3388ff", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 0.9, "radius": 23.43916535992238, "stroke": true, "weight": 3}
+            ).addTo(feature_group_481c8cda332d2b0ecc44e872818a552a);
+        
+    
+        var popup_ed6f83f51049e9c850546d71e0443de1 = L.popup({"maxWidth": 260});
+
+        
+            var html_084c3233136efd90fd752f0c49cbd793 = $(`<div id="html_084c3233136efd90fd752f0c49cbd793" style="width: 100.0%; height: 100.0%;"><b>Volketswil</b><br/>BFS: 0199<br/>15+ Einwohner:innen: 16'521</div>`)[0];
+            popup_ed6f83f51049e9c850546d71e0443de1.setContent(html_084c3233136efd90fd752f0c49cbd793);
+        
+
+        circle_marker_a5544713b6a7f19c84c9c87055a4c5f0.bindPopup(popup_ed6f83f51049e9c850546d71e0443de1)
+        ;
+
+        
+    
+    
+            circle_marker_a5544713b6a7f19c84c9c87055a4c5f0.bindTooltip(
+                `<div>
+                     Volketswil — 15+: 16'521
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var circle_marker_f80715636fd8267dd8c4af71179df60e = L.circleMarker(
+                [47.41545430369557, 8.64377016529211],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3388ff", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 0.9, "radius": 15.118097757666026, "stroke": true, "weight": 3}
+            ).addTo(feature_group_481c8cda332d2b0ecc44e872818a552a);
+        
+    
+        var popup_a3d39ff8b0a8bb8ade8daedd48b53062 = L.popup({"maxWidth": 260});
+
+        
+            var html_281ab71460b0096e6c745c9ca69fdcfd = $(`<div id="html_281ab71460b0096e6c745c9ca69fdcfd" style="width: 100.0%; height: 100.0%;"><b>Wangen-Brüttisellen</b><br/>BFS: 0200<br/>15+ Einwohner:innen: 6'873</div>`)[0];
+            popup_a3d39ff8b0a8bb8ade8daedd48b53062.setContent(html_281ab71460b0096e6c745c9ca69fdcfd);
+        
+
+        circle_marker_f80715636fd8267dd8c4af71179df60e.bindPopup(popup_a3d39ff8b0a8bb8ade8daedd48b53062)
+        ;
+
+        
+    
+    
+            circle_marker_f80715636fd8267dd8c4af71179df60e.bindTooltip(
+                `<div>
+                     Wangen-Brüttisellen — 15+: 6'873
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var feature_group_eaf1638c7573f1554c4809d1e2eeed72 = L.featureGroup(
+                {}
+            ).addTo(map_452fa75f470ee54c5add29e25fa334fb);
+        
+    
+        function geo_json_b4d23a027f3796cecbde09b74f737b58_styler(feature) {
+            switch(feature.id) {
+                default:
+                    return {"color": "#b50000", "fillColor": "#b50000", "fillOpacity": 0.04, "opacity": 0.6, "weight": 2};
+            }
+        }
+
+        function geo_json_b4d23a027f3796cecbde09b74f737b58_onEachFeature(feature, layer) {
+            layer.on({
+            });
+        };
+        var geo_json_b4d23a027f3796cecbde09b74f737b58 = L.geoJson(null, {
+                onEachFeature: geo_json_b4d23a027f3796cecbde09b74f737b58_onEachFeature,
+            
+                style: geo_json_b4d23a027f3796cecbde09b74f737b58_styler,
+        });
+
+        function geo_json_b4d23a027f3796cecbde09b74f737b58_add (data) {
+            geo_json_b4d23a027f3796cecbde09b74f737b58
+                .addData(data)
+                .addTo(feature_group_eaf1638c7573f1554c4809d1e2eeed72);
+        }
+            geo_json_b4d23a027f3796cecbde09b74f737b58_add({"features": [{"geometry": {"coordinates": [[[8.815556153488972, 47.338168543273504], [8.669009150005943, 47.426760656937795], [8.677375471893491, 47.443628653137345], [8.69073915601556, 47.45711103927669], [8.753626090762276, 47.4661904184897], [8.831550231239005, 47.43903088231315], [8.910297665574838, 47.38986051658085], [8.891800389647651, 47.36632756556079], [8.815556153488972, 47.338168543273504]]], "type": "Polygon"}, "id": "0", "type": "Feature"}], "type": "FeatureCollection"});
+
+        
+    
+            var circle_marker_c4841b2068149699549a3b1064031208 = L.circleMarker(
+                [47.39584427618507, 8.748919353292479],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3388ff", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 0.9, "radius": 19.7727586985772, "stroke": true, "weight": 3}
+            ).addTo(feature_group_eaf1638c7573f1554c4809d1e2eeed72);
+        
+    
+        var popup_a0eae66e7233108d7e293ea1982158f6 = L.popup({"maxWidth": 260});
+
+        
+            var html_0050d4c82acd77092d63c29320ee347e = $(`<div id="html_0050d4c82acd77092d63c29320ee347e" style="width: 100.0%; height: 100.0%;"><b>Fehraltorf</b><br/>BFS: 0172<br/>15+ Einwohner:innen: 5'735</div>`)[0];
+            popup_a0eae66e7233108d7e293ea1982158f6.setContent(html_0050d4c82acd77092d63c29320ee347e);
+        
+
+        circle_marker_c4841b2068149699549a3b1064031208.bindPopup(popup_a0eae66e7233108d7e293ea1982158f6)
+        ;
+
+        
+    
+    
+            circle_marker_c4841b2068149699549a3b1064031208.bindTooltip(
+                `<div>
+                     Fehraltorf — 15+: 5'735
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var circle_marker_aa5bc07be883fa0611be8a41fb722da8 = L.circleMarker(
+                [47.36722786237685, 8.829818316763916],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3388ff", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 0.9, "radius": 14.921368141535549, "stroke": true, "weight": 3}
+            ).addTo(feature_group_eaf1638c7573f1554c4809d1e2eeed72);
+        
+    
+        var popup_b2d2621ca73f8662ccb76f85ca7a7e10 = L.popup({"maxWidth": 260});
+
+        
+            var html_a8fad58b5a3423701d453fda42c2607d = $(`<div id="html_a8fad58b5a3423701d453fda42c2607d" style="width: 100.0%; height: 100.0%;"><b>Hittnau</b><br/>BFS: 0173<br/>15+ Einwohner:innen: 3'266</div>`)[0];
+            popup_b2d2621ca73f8662ccb76f85ca7a7e10.setContent(html_a8fad58b5a3423701d453fda42c2607d);
+        
+
+        circle_marker_aa5bc07be883fa0611be8a41fb722da8.bindPopup(popup_b2d2621ca73f8662ccb76f85ca7a7e10)
+        ;
+
+        
+    
+    
+            circle_marker_aa5bc07be883fa0611be8a41fb722da8.bindTooltip(
+                `<div>
+                     Hittnau — 15+: 3'266
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var circle_marker_25c94847350025351ad0ea9379d8ec68 = L.circleMarker(
+                [47.4443621944586, 8.69043923573399],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3388ff", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 0.9, "radius": 18.384584390538595, "stroke": true, "weight": 3}
+            ).addTo(feature_group_eaf1638c7573f1554c4809d1e2eeed72);
+        
+    
+        var popup_d82dad80a78fdb57c3abf18cf18b1ecf = L.popup({"maxWidth": 260});
+
+        
+            var html_195ac64a6ea9d59f32c9af2bcbb68c77 = $(`<div id="html_195ac64a6ea9d59f32c9af2bcbb68c77" style="width: 100.0%; height: 100.0%;"><b>Lindau</b><br/>BFS: 0176<br/>15+ Einwohner:innen: 4'958</div>`)[0];
+            popup_d82dad80a78fdb57c3abf18cf18b1ecf.setContent(html_195ac64a6ea9d59f32c9af2bcbb68c77);
+        
+
+        circle_marker_25c94847350025351ad0ea9379d8ec68.bindPopup(popup_d82dad80a78fdb57c3abf18cf18b1ecf)
+        ;
+
+        
+    
+    
+            circle_marker_25c94847350025351ad0ea9379d8ec68.bindTooltip(
+                `<div>
+                     Lindau — 15+: 4'958
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var circle_marker_31eac72b2d6acf76ea0df0f033fcc9a4 = L.circleMarker(
+                [47.34639778900265, 8.809399315197638],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3388ff", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 0.9, "radius": 26.991589475303268, "stroke": true, "weight": 3}
+            ).addTo(feature_group_eaf1638c7573f1554c4809d1e2eeed72);
+        
+    
+        var popup_dbbe7cd7ff6a90baa1aeb0e0ddd014f1 = L.popup({"maxWidth": 260});
+
+        
+            var html_75a7894b725b1d24617eb09173d0fdb5 = $(`<div id="html_75a7894b725b1d24617eb09173d0fdb5" style="width: 100.0%; height: 100.0%;"><b>Pfäffikon</b><br/>BFS: 0177<br/>15+ Einwohner:innen: 10'687</div>`)[0];
+            popup_dbbe7cd7ff6a90baa1aeb0e0ddd014f1.setContent(html_75a7894b725b1d24617eb09173d0fdb5);
+        
+
+        circle_marker_31eac72b2d6acf76ea0df0f033fcc9a4.bindPopup(popup_dbbe7cd7ff6a90baa1aeb0e0ddd014f1)
+        ;
+
+        
+    
+    
+            circle_marker_31eac72b2d6acf76ea0df0f033fcc9a4.bindTooltip(
+                `<div>
+                     Pfäffikon — 15+: 10'687
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var circle_marker_671dd37411191b7466c13260f087be03 = L.circleMarker(
+                [47.40328377326927, 8.788408780472404],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3388ff", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 0.9, "radius": 16.217416365408006, "stroke": true, "weight": 3}
+            ).addTo(feature_group_eaf1638c7573f1554c4809d1e2eeed72);
+        
+    
+        var popup_974cd424e1f768910002f27d08a3d53a = L.popup({"maxWidth": 260});
+
+        
+            var html_221f0de10830f02094c596b384267c50 = $(`<div id="html_221f0de10830f02094c596b384267c50" style="width: 100.0%; height: 100.0%;"><b>Russikon</b><br/>BFS: 0178<br/>15+ Einwohner:innen: 3'858</div>`)[0];
+            popup_974cd424e1f768910002f27d08a3d53a.setContent(html_221f0de10830f02094c596b384267c50);
+        
+
+        circle_marker_671dd37411191b7466c13260f087be03.bindPopup(popup_974cd424e1f768910002f27d08a3d53a)
+        ;
+
+        
+    
+    
+            circle_marker_671dd37411191b7466c13260f087be03.bindTooltip(
+                `<div>
+                     Russikon — 15+: 3'858
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var circle_marker_63fd0798a228713167e27754f1806016 = L.circleMarker(
+                [47.42743988237365, 8.772413143245416],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3388ff", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 0.9, "radius": 14.169130649571372, "stroke": true, "weight": 3}
+            ).addTo(feature_group_eaf1638c7573f1554c4809d1e2eeed72);
+        
+    
+        var popup_995f029b97f1646d9e642a4e034b07f4 = L.popup({"maxWidth": 260});
+
+        
+            var html_0218603c3969a8e100c17080b75a2d10 = $(`<div id="html_0218603c3969a8e100c17080b75a2d10" style="width: 100.0%; height: 100.0%;"><b>Weisslingen</b><br/>BFS: 0180<br/>15+ Einwohner:innen: 2'945</div>`)[0];
+            popup_995f029b97f1646d9e642a4e034b07f4.setContent(html_0218603c3969a8e100c17080b75a2d10);
+        
+
+        circle_marker_63fd0798a228713167e27754f1806016.bindPopup(popup_995f029b97f1646d9e642a4e034b07f4)
+        ;
+
+        
+    
+    
+            circle_marker_63fd0798a228713167e27754f1806016.bindTooltip(
+                `<div>
+                     Weisslingen — 15+: 2'945
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var circle_marker_1653e917e43139c4c00f505c463165ac = L.circleMarker(
+                [47.398700840548656, 8.862714079241096],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3388ff", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 0.9, "radius": 10.869256474226276, "stroke": true, "weight": 3}
+            ).addTo(feature_group_eaf1638c7573f1554c4809d1e2eeed72);
+        
+    
+        var popup_fc2a57c150d89961fed2735d9ee490a1 = L.popup({"maxWidth": 260});
+
+        
+            var html_65dc325e1e25bb436840f3e40364d87d = $(`<div id="html_65dc325e1e25bb436840f3e40364d87d" style="width: 100.0%; height: 100.0%;"><b>Wila</b><br/>BFS: 0181<br/>15+ Einwohner:innen: 1'733</div>`)[0];
+            popup_fc2a57c150d89961fed2735d9ee490a1.setContent(html_65dc325e1e25bb436840f3e40364d87d);
+        
+
+        circle_marker_1653e917e43139c4c00f505c463165ac.bindPopup(popup_fc2a57c150d89961fed2735d9ee490a1)
+        ;
+
+        
+    
+    
+            circle_marker_1653e917e43139c4c00f505c463165ac.bindTooltip(
+                `<div>
+                     Wila — 15+: 1'733
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var circle_marker_9bd27699be1fe4fa3253f3dad95333c8 = L.circleMarker(
+                [47.418346197246045, 8.819412991196295],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3388ff", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 0.9, "radius": 7.5897751463302745, "stroke": true, "weight": 3}
+            ).addTo(feature_group_eaf1638c7573f1554c4809d1e2eeed72);
+        
+    
+        var popup_d8e8c2ce211db3940c80b5bcc1dc6a0d = L.popup({"maxWidth": 260});
+
+        
+            var html_298fae6a0de83c4c2061c0441dd0638e = $(`<div id="html_298fae6a0de83c4c2061c0441dd0638e" style="width: 100.0%; height: 100.0%;"><b>Wildberg</b><br/>BFS: 0182<br/>15+ Einwohner:innen: 845</div>`)[0];
+            popup_d8e8c2ce211db3940c80b5bcc1dc6a0d.setContent(html_298fae6a0de83c4c2061c0441dd0638e);
+        
+
+        circle_marker_9bd27699be1fe4fa3253f3dad95333c8.bindPopup(popup_d8e8c2ce211db3940c80b5bcc1dc6a0d)
+        ;
+
+        
+    
+    
+            circle_marker_9bd27699be1fe4fa3253f3dad95333c8.bindTooltip(
+                `<div>
+                     Wildberg — 15+: 845
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var circle_marker_11e7fc1e7d259e69816789e47652f055 = L.circleMarker(
+                [47.42981280569186, 8.740434410534808],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3388ff", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 0.9, "radius": 32.0, "stroke": true, "weight": 3}
+            ).addTo(feature_group_eaf1638c7573f1554c4809d1e2eeed72);
+        
+    
+        var popup_2bde3f2ac5046f7c71872aedefb0f537 = L.popup({"maxWidth": 260});
+
+        
+            var html_169cb2978c22b2f6dfb617847fd789ce = $(`<div id="html_169cb2978c22b2f6dfb617847fd789ce" style="width: 100.0%; height: 100.0%;"><b>Illnau-Effretikon</b><br/>BFS: 0296<br/>15+ Einwohner:innen: 15'021</div>`)[0];
+            popup_2bde3f2ac5046f7c71872aedefb0f537.setContent(html_169cb2978c22b2f6dfb617847fd789ce);
+        
+
+        circle_marker_11e7fc1e7d259e69816789e47652f055.bindPopup(popup_2bde3f2ac5046f7c71872aedefb0f537)
+        ;
+
+        
+    
+    
+            circle_marker_11e7fc1e7d259e69816789e47652f055.bindTooltip(
+                `<div>
+                     Illnau-Effretikon — 15+: 15'021
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var circle_marker_1ed8a344eb654bd501f9e0fd345c3cd3 = L.circleMarker(
+                [47.38866476639331, 8.89240967802217],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3388ff", "fillOpacity": 0.65, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 0.9, "radius": 17.139131160096024, "stroke": true, "weight": 3}
+            ).addTo(feature_group_eaf1638c7573f1554c4809d1e2eeed72);
+        
+    
+        var popup_d739ebad7413afa687f2ff4da1aceb08 = L.popup({"maxWidth": 260});
+
+        
+            var html_37fa3f9bc761889a247042df8ef15cda = $(`<div id="html_37fa3f9bc761889a247042df8ef15cda" style="width: 100.0%; height: 100.0%;"><b>Bauma</b><br/>BFS: 0297<br/>15+ Einwohner:innen: 4'309</div>`)[0];
+            popup_d739ebad7413afa687f2ff4da1aceb08.setContent(html_37fa3f9bc761889a247042df8ef15cda);
+        
+
+        circle_marker_1ed8a344eb654bd501f9e0fd345c3cd3.bindPopup(popup_d739ebad7413afa687f2ff4da1aceb08)
+        ;
+
+        
+    
+    
+            circle_marker_1ed8a344eb654bd501f9e0fd345c3cd3.bindTooltip(
+                `<div>
+                     Bauma — 15+: 4'309
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            map_452fa75f470ee54c5add29e25fa334fb.fitBounds(
+                [[47.258050909416625, 8.58902222872111], [47.4661904184897, 8.94624142771028]],
+                {}
+            );
+        
+    
+            var layer_control_273f5e5a2f79c7633776f490aa17710f = {
+                base_layers : {
+                    "cartodbpositron" : tile_layer_9923180f59f31d53323fdb7386918b0d,
+                },
+                overlays :  {
+                    "Bezirk Hinwil" : feature_group_ca6883c34ca216b3f3ec86eae0374127,
+                    "Bezirk Uster" : feature_group_481c8cda332d2b0ecc44e872818a552a,
+                    "Bezirk Pf\u00e4ffikon" : feature_group_eaf1638c7573f1554c4809d1e2eeed72,
+                },
+            };
+            L.control.layers(
+                layer_control_273f5e5a2f79c7633776f490aa17710f.base_layers,
+                layer_control_273f5e5a2f79c7633776f490aa17710f.overlays,
+                {"autoZIndex": true, "collapsed": false, "position": "topright"}
+            ).addTo(map_452fa75f470ee54c5add29e25fa334fb);
+        
+</script>
+</html>
